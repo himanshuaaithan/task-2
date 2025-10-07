@@ -1,0 +1,270 @@
+@font-face {
+    font-family: nothing;
+    src: url(./nothingfont.otf);
+}
+@font-face {
+    font-family: nothing2;
+    src: url(./nothing3.otf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+
+}
+
+.main{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+
+}
+
+.navbar{
+    height: 90px;
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    padding: 8px 20px;
+}
+
+.navbar>img{
+    height: 100%;
+    width: 20%;
+
+}
+
+.navbar>h1{
+    position: absolute;
+    left: 60px;
+    font-family: nothing;
+    color: white;
+    font-weight: 400;
+    font-size: 35px;
+}
+
+.searchbar img{
+    height: 40px;
+    width: 270px;
+
+}
+.searchbar input{
+    position: absolute;
+    top: 34%;
+    left: 30%;
+    border: none;
+    background-color: transparent;
+    font-size: 15px;
+    color: #fff;
+}
+
+input:focus{
+    outline: none;
+}
+
+.navlast{
+    height: 100%;
+    width: 50%;
+    font-family: nothing2;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 30px;
+    color: #fff;
+  
+}
+.navlast img{
+ height: 50px;
+}
+.navlast h1{
+    position: absolute;
+    top: 25%;
+    left: 58%;
+    font-size: 30px;
+}
+.navlast h2{
+    position: absolute;
+     top: 28%;
+    left: 72%;
+    font-size: 26px;
+}
+.navlast h3{
+    position: absolute;
+    font-size: 20px;
+    top: 32%;
+    left: 87%;
+}
+.herostn{
+  height: 80vh;
+  width: 100%;
+
+  position: relative;
+}
+.li1{
+    height: 2px;
+    width: 685px;
+    position: absolute;
+    background-color: #fff;
+    bottom: 30%;
+    right: 0;
+
+}
+.li2{
+    height: 2px;
+    width: 49px;
+    background-color: #fff;
+    rotate: 130deg;
+    position: absolute;
+    bottom: 26%;
+    left: 41%;
+}
+.li3{
+     height: 2px;
+    width: 512px;
+    background-color: #fff;
+
+    position: absolute;
+    bottom: 22%;
+    left: 0;
+}
+.li4{
+    height: 2px;
+    width: 640px;
+    position: absolute;
+    background-color: #fff;
+    top: 25%;
+    right: 0;
+
+}
+.li5{
+    height: 2px;
+    width: 280px;
+    position: absolute;
+    background-color: #fff;
+    top: 30%;
+    right: 0;
+
+}
+
+.li6{
+    height: 2px;
+    width: 104px;
+    background-color: white;
+    position: absolute;
+    rotate: 30deg;
+    top: 20%;
+    left: 40%;
+}
+.li7{
+     height: 2px;
+    width: 203px;
+    background-color: white;
+    position: absolute;
+    top: 15%;
+    left: 24%;
+}
+
+.li8{
+    height: 2px;
+    width: 130px;
+    background-color: white;
+    position: absolute;
+    rotate: 40deg;
+    top: 7%;
+    left: 15%;
+}
+
+
+.li9{
+    height: 2px;
+    width: 47px;
+    background-color: #fff;
+    rotate: 130deg;
+    position: absolute;
+    top: 33%;
+    left: 74%;
+}
+
+.li10{
+    height: 2px;
+    width: 200px;
+    background-color: #fff;
+    position: absolute;
+    top: 36%;
+    left: 58%;
+}
+
+.li11{
+    height: 2px;
+    width: 47px;
+    background-color: #fff;
+    rotate: 45deg;
+    position: absolute;
+    top: 33%;
+    left: 55%;
+}
+
+.li12{
+    height: 2px;
+    width: 100px;
+    position: absolute;
+    background-color: #fff;
+    top: 30%;
+    right: 44%;
+
+}
+
+.li13{
+    height: 2px;
+    width: 144px;
+    background-color: #fff;
+    rotate: 30deg;
+    position: absolute;
+    top: 23%;
+    left: 37%;
+}
+
+.herostn img{
+    height: 450px;
+    width: 210px;
+    object-fit: cover;
+    position: absolute;
+    top: 10%;
+    right: 25%;
+    rotate: -25deg;
+}
+
+#img2{
+
+    height: 450px;
+    width: 210px;
+    object-fit: cover;
+    position: absolute;
+    top: 14%;
+    right: 20%;
+    rotate: -25deg;
+}
+
+.herostn P{
+    color: rgb(241, 234, 234);
+    font-family: NOTHING;
+    font-size: 25PX;
+    position: absolute;
+    bottom: 22%;
+    left: 20px;
+}
+.herostn h1{
+    color: rgb(131, 126, 126);
+    font-size: 50PX;
+    position: absolute;
+    bottom: 40%;
+    left: 20px;
+}
